@@ -1,0 +1,3 @@
+name = "avocado-dependabot-notifier"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
